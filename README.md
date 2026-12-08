@@ -64,12 +64,9 @@ I enjoy building end-to-end solutions, exploring agentic AI and contributing to 
 ## Contribution activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=arghaneeldas&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arghaneeldas&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub activity graph"/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation"/>
-</picture>
+<img src="assets/activity.svg" width="100%" alt="Contribution calendar and streak statistics"/>
+
+<img src="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 </div>
 
 ---
