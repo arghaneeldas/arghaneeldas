@@ -39,7 +39,31 @@ def graphql(query, variables):
     if result.get("errors"): raise RuntimeError(str(result["errors"]))
     return result["data"]
 
-data=graphql("""query($login:String!){user(login:$login){pullRequests{totalCount} merged:pullRequests(states:MERGED){totalCount} open:pullRequests(states:OPEN){totalCount} closed:pullRequests(states:CLOSED){totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions totalIssueContributions totalRepositoriesWithContributedCommits contributionCalendar{totalContributions}}}}""",{"login":user})["user"]
+data=graphql("""query($login:String!){user(login:$login){pullRequests{totalCount} merged:pullRequests(states:MERGED){totalCount} open:pullRequests(states:OPEN){totalCount} closed:pullRequests(states:CLOSED){totalCount} issues{totalCount} contributionsCollection{totalCommitContributions totalPullRequestContributions totalPullRequestReviewContributions totalIssueContributions totalRepositoriesWithContributedCommits contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}""",{"login":user})["user"]
 c=data["contributionsCollection"]
 (out/"github-stats.svg").write_text(card("GitHub overview", [("Public repositories",profile["public_repos"]),("Repository stars",sum(r["stargazers_count"] for r in repos)),("Followers",profile["followers"]),("Pull requests (all time)",data["pullRequests"]["totalCount"]),("Merged pull requests",data["merged"]["totalCount"]),("Open pull requests",data["open"]["totalCount"]),("Closed without merge",data["closed"]["totalCount"]),("Issues opened (all time)",data["issues"]["totalCount"])]))
 (out/"contributions.svg").write_text(card("Contributions | last 12 months",[("Total calendar contributions",c["contributionCalendar"]["totalContributions"]),("Commit contributions",c["totalCommitContributions"]),("Pull request contributions",c["totalPullRequestContributions"]),("Pull request reviews",c["totalPullRequestReviewContributions"]),("Issue contributions",c["totalIssueContributions"]),("Repositories with commits",c["totalRepositoriesWithContributedCommits"]),("Updated (UTC)",datetime.date.today().isoformat())]))
+
+weeks=c["contributionCalendar"]["weeks"]
+days=sorted((d for w in weeks for d in w["contributionDays"]),key=lambda d:d["date"])
+longest=run=0
+for d in days:
+    run=run+1 if d["contributionCount"] else 0
+    longest=max(longest,run)
+current=0
+for d in reversed(days[:-1] if days and not days[-1]["contributionCount"] else days):
+    if not d["contributionCount"]: break
+    current+=1
+parts=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260"><rect x="1" y="1" width="898" height="258" rx="14" fill="#1a1b26" stroke="#414868"/><g font-family="Verdana,sans-serif">']
+for x,label,value in [(150,"Contributions",c["contributionCalendar"]["totalContributions"]),(450,"Current streak (days)",current),(750,"Longest streak (days)",longest)]:
+    parts.append(f'<text x="{x}" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#7aa2f7">{value}</text><text x="{x}" y="66" text-anchor="middle" font-size="13" fill="#a9b1d6">{label}</text>')
+parts.append('<text x="26" y="98" fill="#a9b1d6" font-size="12">Contribution calendar | last 12 months</text>')
+colors=["#292e42","#244d40","#34785a","#56a66d","#9ece6a"]
+for i,w in enumerate(weeks):
+    for d in w["contributionDays"]:
+        day=(datetime.date.fromisoformat(d["date"]).weekday()+1)%7
+        n=d["contributionCount"]
+        level=0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4
+        parts.append(f'<rect x="{26+i*16}" y="{111+day*16}" width="12" height="12" rx="2" fill="{colors[level]}"><title>{d["date"]}: {n} contributions</title></rect>')
+parts.append('<text x="26" y="244" font-size="11" fill="#a9b1d6">Daily activity · refreshed automatically</text></g></svg>')
+(out/"activity.svg").write_text("".join(parts))
