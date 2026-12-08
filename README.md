@@ -25,8 +25,8 @@ Name      : Arghaneel Das
 Role      : Computer Science Student
 Education : Atria Institute of Technology
 Location  : Bangalore, India
-Focus     : Data Analytics
-Learning  : React, Next.js, Python, SQL
+Focus     : Applied AI & Software Development
+Working   : Python, JavaScript, Java, SQL
 Mission   : Build practical software and AI-powered
             solutions that solve real-world problems.
 ```
@@ -79,13 +79,13 @@ $ github stats
 <div align="center">
 
 <img
-  src="https://github-readme-stats-self-five-30.vercel.app/api?username=Arghaneel&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+  src="https://github-readme-stats-self-five-30.vercel.app/api?username=arghaneeldas&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
   width="48%"
   alt="GitHub Stats"
 />
 
 <img
-  src="https://github-readme-stats-self-five-30.vercel.app/api/top-langs/?username=Arghaneel&layout=compact&theme=tokyonight&hide_border=true"
+  src="https://github-readme-stats-self-five-30.vercel.app/api/top-langs/?username=arghaneeldas&layout=compact&theme=tokyonight&hide_border=true"
   width="48%"
   alt="Top Languages"
 />
@@ -102,6 +102,7 @@ $ ls projects
 projects
 ├── Jeevandhara
 ├── SixthSense
+├── ElectriFlow
 ├── Portfolio Website
 └── Carbon Grove
 ```
@@ -114,10 +115,10 @@ $ git log --streak
 
 <div align="center">
 
-<a href="https://git.io/streak-stats">
+<a href="https://streak-stats.demolab.com?user=arghaneeldas&theme=tokyonight&hide_border=true">
 
 <img
-  src="https://streak-stats.demolab.com?user=Arghaneel&theme=tokyonight&hide_border=true"
+  src="https://streak-stats.demolab.com?user=arghaneeldas&theme=tokyonight&hide_border=true"
   alt="GitHub Streak"
 />
 
@@ -132,12 +133,12 @@ $ github activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph-azure-two.vercel.app/graph?username=Arghaneel&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arghaneeldas&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
 
 </div>
 ### 🏆 GitHub Achievements
 
-[![Pull Shark ×2](https://img.shields.io/badge/Pull%20Shark-%F0%9F%A6%88%20%C3%972-blue)](https://github.com/Arghaneel?tab=achievements)
+[![Pull Shark ×2](https://img.shields.io/badge/Pull%20Shark-%F0%9F%A6%88%20%C3%972-blue)](https://github.com/arghaneeldas?tab=achievements)
 ```bash
 $ snake --contributions
 ```
@@ -145,13 +146,19 @@ $ snake --contributions
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/Arghaneel/Arghaneel/output/github-contribution-grid-snake-dark.svg"
+  src="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake-dark.svg"
   alt="Snake animation"
 />
 
 </div>
 
 ---
+
+```bash
+$ portfolio
+```
+
+[![Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://arghaneel-portfolio.vercel.app/)
 
 ```bash
 $ contact
@@ -167,7 +174,7 @@ $ contact
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Arghaneel">
+<a href="https://github.com/arghaneeldas">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
