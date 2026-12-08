@@ -1,12 +1,6 @@
 <div align="center">
 <img src="assets/banner-dark.svg" width="100%" alt="Arghaneel Das — GitHub profile"/>
 
-# Arghaneel Das
-
-**Computer Science Student · Applied AI Intern @ DeepAgentLabs**
-
-Building practical AI systems, software and connected devices.
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://arghaneel-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arghaneel-das-690b4b355)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arghaneeldas29@gmail.com)
@@ -56,6 +50,16 @@ I enjoy building end-to-end solutions, exploring agentic AI and contributing to 
 </div>
 
 <sub>Cards are generated daily using GitHub Actions and stored in this repository. Language percentages reflect code volume, not proficiency.</sub>
+
+## Contributions & pull requests
+
+<div align="center">
+<img src="assets/contributions.svg" width="75%" alt="GitHub contributions over the last 12 months"/>
+</div>
+
+[All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aarghaneeldas) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aarghaneeldas) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Aarghaneeldas)
+
+<sub>Counts reflect activity visible to the workflow token; private activity may be excluded.</sub>
 
 ## Contribution activity
 
