@@ -67,3 +67,22 @@ for i,w in enumerate(weeks):
         parts.append(f'<rect x="{26+i*16}" y="{111+day*16}" width="12" height="12" rx="2" fill="{colors[level]}"><title>{d["date"]}: {n} contributions</title></rect>')
 parts.append('<text x="26" y="244" font-size="11" fill="#a9b1d6">Daily activity · refreshed automatically</text></g></svg>')
 (out/"activity.svg").write_text("".join(parts))
+
+# Local 30-day contribution activity graph.
+recent=days[-30:]
+if recent:
+    peak=max(4,max(d["contributionCount"] for d in recent))
+    peak=((peak+3)//4)*4
+    x=lambda i: 60+i*810/max(1,len(recent)-1)
+    y=lambda n: 220-150*n/peak
+    points=" ".join(f"{x(i):.1f},{y(d['contributionCount']):.1f}" for i,d in enumerate(recent))
+    g=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285"><rect x="1" y="1" width="898" height="283" rx="12" fill="#0d1117" stroke="#30363d"/><g font-family="Verdana,sans-serif"><text x="26" y="32" fill="#e6edf3" font-size="18" font-weight="bold">GitHub Contribution Graph</text><text x="26" y="51" fill="#8b949e" font-size="11">Daily contributions · Last 30 days</text>']
+    for n in range(0,peak+1,peak//4):
+        g.append(f'<path d="M60 {y(n)} H870" stroke="#30363d" stroke-dasharray="4 4"/><text x="48" y="{y(n)+4}" text-anchor="end" fill="#8b949e" font-size="11">{n}</text>')
+    g.append(f'<polygon points="60,220 {points} {x(len(recent)-1)},220" fill="#238636" opacity=".25"/><polyline points="{points}" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linejoin="round"/>')
+    for i,d in enumerate(recent):
+        g.append(f'<circle cx="{x(i)}" cy="{y(d["contributionCount"])}" r="3" fill="#3fb950"><title>{d["date"]}: {d["contributionCount"]}</title></circle>')
+        if i%7==0 or i==len(recent)-1:
+            g.append(f'<text x="{x(i)}" y="242" text-anchor="middle" fill="#8b949e" font-size="10">{d["date"][5:]}</text>')
+    g.append('<text x="450" y="268" text-anchor="middle" fill="#8b949e" font-size="11">Date (UTC) · Refreshed daily</text></g></svg>')
+    (out/"contribution-graph.svg").write_text("".join(g))
