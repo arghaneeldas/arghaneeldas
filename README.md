@@ -57,14 +57,11 @@ I enjoy building end-to-end solutions, exploring agentic AI and contributing to 
 <img src="assets/contributions.svg" width="75%" alt="GitHub contributions over the last 12 months"/>
 </div>
 
-[All pull requests](https://github.com/pulls?q=is%3Apr+author%3Aarghaneeldas) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aarghaneeldas) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Aarghaneeldas)
 
-<sub>Counts reflect activity visible to the workflow token; private activity may be excluded.</sub>
-
-## Contribution activity
+## GitHub contribution graph
 
 <div align="center">
-<img src="assets/activity.svg" width="100%" alt="Contribution calendar and streak statistics"/>
+<a href="https://github.com/arghaneeldas?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=arghaneeldas&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;custom_title=GitHub%20Contribution%20Graph" width="100%" alt="GitHub contribution activity graph"/></a>
 
 <img src="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 </div>
