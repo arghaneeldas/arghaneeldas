@@ -58,6 +58,16 @@ I enjoy building end-to-end solutions, exploring agentic AI and contributing to 
 </div>
 
 
+<div align="center">
+
+[![All Pull Requests](https://img.shields.io/badge/All_Pull_Requests-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Aarghaneeldas)
+[![Merged Pull Requests](https://img.shields.io/badge/Merged_Pull_Requests-8957E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aarghaneeldas)
+[![Issues](https://img.shields.io/badge/Issues-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/issues?q=is%3Aissue+author%3Aarghaneeldas)
+
+<sub>Counts reflect activity visible to the workflow token; private activity may be excluded.</sub>
+
+</div>
+
 ## GitHub contribution graph
 
 <div align="center">
