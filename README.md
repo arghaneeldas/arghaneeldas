@@ -71,7 +71,7 @@ I enjoy building end-to-end solutions, exploring agentic AI and contributing to 
 ## GitHub contribution graph
 
 <div align="center">
-<a href="https://github.com/arghaneeldas?tab=overview"><img src="https://github-readme-activity-graph.vercel.app/graph?username=arghaneeldas&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;custom_title=GitHub%20Contribution%20Graph" width="100%" alt="GitHub contribution activity graph"/></a>
+<a href="https://github.com/arghaneeldas?tab=overview"><img src="assets/contribution-graph.svg" width="100%" alt="GitHub contribution activity graph"/></a>
 
 <img src="https://raw.githubusercontent.com/arghaneeldas/arghaneeldas/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 </div>
